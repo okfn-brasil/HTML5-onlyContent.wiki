@@ -2,6 +2,7 @@ Lembretes:
 
 * https://softwareengineering.stackexchange.com/a/272619/84349
 * pandoc
+* diretivas de apoio apesar de em desuso, https://www.w3.org/TR/html-polyglot
 
 Onlycontent iniciativas:
 * NLM only-content = sem menus ou navegação no miolo, https://www.nlm.nih.gov/web/documentation/TemplateDocumentation/HTML_Only.html
