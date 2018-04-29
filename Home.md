@@ -1,3 +1,5 @@
+to-do: melhor que [onlyContent-filter.xsl](https://github.com/okfn-brasil/HTML5-onlyContent/blob/master/src/onlyContent-filter.xsl), que resultou ser instável, usar efetivamente uma array de XPathes ou um `domXPath-clean.csv` para comentar e implementar o limpador padronizado.
+
 Lembretes:
 
 * https://softwareengineering.stackexchange.com/a/272619/84349
