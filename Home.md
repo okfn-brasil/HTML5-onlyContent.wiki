@@ -1,3 +1,36 @@
+to-do-urgent, a source-code Guide
+
+### Source-code Style Guide 
+... style guide for XHTML5 soruce code...
+
+* UTF-8 (no BOM!)
+* add the following configuration setting to protect your git repo from Windows line endings (CRLF) creeping in `git config --global core.autocrlf true`. [soruce](https://github.com/gusaiani/elixir_style_guide/blob/master/README_ptBR.md)
+
+* Use two spaces per indentation level. No hard tabs
+
+* Use spaces around operators, after commas, colons and semicolons. Examples: "1 + 1 = 2" (not "1+1=2"), "hello, etc." (not "hello ," or "hello,etc").
+
+* Do not use spaces after non-word operators that only take one argument; or around the range operator. Examples: "-1" (not "- 1"), "range 1..10" (not "1 .. 10").
+
+* Use blank lines before (or between close/open) `<section>`, `<article>`, `<html>`, etc. big-blocks.
+
+* Run single-line `<p>...</p>`, `<li>...</li>`, etc. all other "independent blocks". <br/>`<div>`  is the only that have some contextual decision rules. Use `<br/>` at end-of-line (so string "etc_content <br/>\n").
+
+* Run inline all formating marks as `<b>`, `<i>`, `<span>`, etc. 
+
+* ident ul/li, ol/li, etc. div/p, section/p, etc. pairs.
+
+* etc: pick good names and ID values; indent consistently; not limit line length (! all editor today have wrap and grep runs better with all in one line); standardize character case to lower for tags and attributes; not use comments.
+
+Other interesting soruces:
+* https://google.github.io/styleguide/xmlstyle.html
+* https://google.github.io/styleguide/htmlcssguide.html = https://github.com/google/styleguide/blob/gh-pages/htmlcssguide.html
+* SciELO JATS guide
+* ...
+----
+
+## Other
+
 to-do: melhor que [onlyContent-filter.xsl](https://github.com/okfn-brasil/HTML5-onlyContent/blob/master/src/onlyContent-filter.xsl), que resultou ser instável, usar efetivamente uma array de XPathes ou um `domXPath-clean.csv` para comentar e implementar o limpador padronizado.
 
 Lembretes:
