@@ -1,12 +1,12 @@
 to-do-urgent, a source-code Guide
 
 ### Source-code Style Guide 
-... style guide for XHTML5 soruce code...
+... style guide for XHTML5 soruce code... Aims: to enhance "human-readable" and "stable checksum" characteristics of  HTML5-onlyContent.
 
 * UTF-8 (no BOM!)
 * add the following configuration setting to protect your git repo from Windows line endings (CRLF) creeping in `git config --global core.autocrlf true`. [soruce](https://github.com/gusaiani/elixir_style_guide/blob/master/README_ptBR.md)
 
-* Use two spaces per indentation level. No hard tabs
+* Use two spaces per indentation level. No hard tabs. ([Allman style](https://en.wikipedia.org/wiki/Indentation_style#Allman_style))
 
 * Use spaces around operators, after commas, colons and semicolons. Examples: "1 + 1 = 2" (not "1+1=2"), "hello, etc." (not "hello ," or "hello,etc").
 
