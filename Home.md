@@ -1,5 +1,7 @@
 to-do-urgent, a source-code Guide
 
+* checksum no navegador! https://developer.mozilla.org/en-US/docs/Web/Security/Subresource_Integrity
+
 ### Source-code Style Guide 
 ... style guide for XHTML5 soruce code... Aims: to enhance "human-readable" and "stable checksum" characteristics of  HTML5-onlyContent.
 
