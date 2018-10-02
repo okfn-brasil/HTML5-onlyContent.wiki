@@ -1,5 +1,8 @@
+
+
 to-do-urgent, a source-code Guide
 
+* Use "container" for many open data formats, https://github.com/substance/dar
 * checksum no navegador! https://developer.mozilla.org/en-US/docs/Web/Security/Subresource_Integrity
 
 ### Source-code Style Guide 
