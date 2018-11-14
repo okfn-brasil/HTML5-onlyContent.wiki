@@ -4,6 +4,7 @@ to-do-urgent, a source-code Guide
 
 * Use "container" for many open data formats, https://github.com/substance/dar
 * checksum no navegador! https://developer.mozilla.org/en-US/docs/Web/Security/Subresource_Integrity
+* Phrasing_content! https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/Content_categories#Phrasing_content
 
 ### Source-code Style Guide 
 ... style guide for XHTML5 soruce code... Aims: to enhance "human-readable" and "stable checksum" characteristics of  HTML5-onlyContent.
